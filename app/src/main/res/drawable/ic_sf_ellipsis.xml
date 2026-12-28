@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF-style ellipsis (horizontal 3 dots) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5.5,10.3A1.7,1.7 0 1,1 5.49,10.3Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12.0,10.3A1.7,1.7 0 1,1 11.99,10.3Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18.5,10.3A1.7,1.7 0 1,1 18.49,10.3Z" />
+</vector>

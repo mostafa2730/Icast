@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF-style backward.fill: Apple Music twin rounded left triangles -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.6,6.3C11.6,5.42 10.63,4.88 9.88,5.34L2.52,9.9C1.82,10.33 1.82,11.35 2.52,11.78L9.88,16.34C10.63,16.8 11.6,16.26 11.6,15.38V6.3Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M21.4,6.3C21.4,5.42 20.43,4.88 19.68,5.34L12.32,9.9C11.62,10.33 11.62,11.35 12.32,11.78L19.68,16.34C20.43,16.8 21.4,16.26 21.4,15.38V6.3Z" />
+</vector>

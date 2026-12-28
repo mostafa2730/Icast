@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF-style speaker.fill -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14.7,4.9C15.32,4.38 16.25,4.82 16.25,5.64V18.36C16.25,19.18 15.32,19.62 14.7,19.1L10.4,15.45H7.2C6.0,15.45 5.2,14.65 5.2,13.45V10.55C5.2,9.35 6.0,8.55 7.2,8.55H10.4L14.7,4.9Z" />
+</vector>

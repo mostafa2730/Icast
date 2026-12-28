@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF-style house.fill -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M11.12,3.62C11.62,3.18 12.38,3.18 12.88,3.62L20.85,10.55C21.25,10.9 21.0,11.55 20.48,11.55H19.0V18.35C19.0,19.65 17.95,20.7 16.65,20.7H7.35C6.05,20.7 5.0,19.65 5.0,18.35V11.55H3.52C3.0,11.55 2.75,10.9 3.15,10.55L11.12,3.62ZM10.0,15.2C10.0,14.25 10.75,13.5 11.7,13.5H12.3C13.25,13.5 14.0,14.25 14.0,15.2V20.7H10.0V15.2Z" />
+</vector>

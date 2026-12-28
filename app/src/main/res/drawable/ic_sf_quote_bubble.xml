@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF-style quote.bubble (outlined Apple Music lyrics / Podcasts transcript) -->
+    <path
+        android:pathData="M7.2,3.8H16.8C19.2,3.8 21.0,5.5 21.0,7.8V13.8C21.0,16.1 19.2,17.8 16.8,17.8H10.5L6.5,20.8C6.05,21.14 5.4,20.82 5.4,20.25V17.4C4.0,16.75 3.0,15.4 3.0,13.8V7.8C3.0,5.5 4.8,3.8 7.2,3.8Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Crisp double quote glyphs inside bubble -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.8,8.7C9.65,8.7 10.3,9.32 10.3,10.22C10.3,11.62 9.48,12.78 8.05,13.3L7.55,12.42C8.35,12.08 8.78,11.58 8.85,11.02C8.08,10.95 7.52,10.38 7.52,9.62C7.52,9.02 8.06,8.7 8.8,8.7Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14.2,8.7C15.05,8.7 15.7,9.32 15.7,10.22C15.7,11.62 14.88,12.78 13.45,13.3L12.95,12.42C13.75,12.08 14.18,11.58 14.25,11.02C13.48,10.95 12.92,10.38 12.92,9.62C12.92,9.02 13.46,8.7 14.2,8.7Z" />
+</vector>

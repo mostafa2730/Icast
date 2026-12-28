@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF-style airplayaudio: concentric radio waves + crisp solid bottom triangle -->
+    <path
+        android:pathData="M6.0,16.7C3.9,14.8 3.2,11.75 4.2,9.05C5.2,6.35 7.75,4.55 10.65,4.35C11.1,4.32 11.55,4.32 12.0,4.32C16.4,4.32 20.0,7.9 20.0,12.32C20.0,14.0 19.45,15.55 18.55,16.82"
+        android:strokeWidth="1.75"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M8.1,14.8C6.9,13.6 6.65,11.72 7.45,10.2C8.25,8.68 9.85,7.75 11.6,7.75C14.1,7.75 16.15,9.78 16.15,12.3C16.15,13.3 15.82,14.2 15.28,14.92"
+        android:strokeWidth="1.75"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M10.4,12.8C10.05,12.1 10.25,11.2 10.95,10.75C11.65,10.3 12.55,10.42 13.05,11.05C13.45,11.55 13.5,12.25 13.18,12.8"
+        android:strokeWidth="1.75"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12.0,15.15C12.35,15.15 12.68,15.32 12.88,15.6L16.55,20.32C16.92,20.8 16.58,21.5 15.96,21.5H8.04C7.42,21.5 7.08,20.8 7.45,20.32L11.12,15.6C11.32,15.32 11.65,15.15 12.0,15.15Z" />
+</vector>
