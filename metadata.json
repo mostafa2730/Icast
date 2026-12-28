@@ -1,6 +1,0 @@
-{
-  "name": "icasts",
-  "description": "A modern dark Liquid Glass podcast app inspired by Apple Podcasts and Apple Music, powered by Kyant0 AndroidLiquidGlass, real RSS feeds, and Media3 ExoPlayer.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
